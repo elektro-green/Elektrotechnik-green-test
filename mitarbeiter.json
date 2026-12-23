@@ -1,0 +1,266 @@
+[
+  {
+    "id": "carolin",
+    "name": "Demo Büro 1",
+    "email": "demo1@example.invalid",
+    "role": "chef",
+    "category": "Büro",
+    "weekly": 18,
+    "schedule": [
+      [
+        "08:00",
+        "12:00",
+        0
+      ],
+      [
+        "08:00",
+        "12:00",
+        0
+      ],
+      [
+        "08:00",
+        "12:00",
+        0
+      ],
+      [
+        "08:00",
+        "12:00",
+        0
+      ],
+      [
+        "08:00",
+        "10:00",
+        0
+      ],
+      null,
+      null
+    ]
+  },
+  {
+    "id": "markus",
+    "name": "Demo Büro 2",
+    "email": "demo2@example.invalid",
+    "role": "chef",
+    "category": "Monteur",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "16:45",
+        30
+      ],
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "gregor",
+    "name": "Demo Mitarbeiter 3",
+    "email": "demo3@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Monteur",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "16:45",
+        30
+      ],
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "stephan",
+    "name": "Demo Mitarbeiter 4",
+    "email": "demo4@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Helfer",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "16:45",
+        30
+      ],
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "leon",
+    "name": "Demo Mitarbeiter 5",
+    "email": "demo5@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Lehrling 3./4. LJ",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "16:45",
+        30
+      ],
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "max",
+    "name": "Demo Mitarbeiter 6",
+    "email": "demo6@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Lehrling 1./2. LJ",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "16:00",
+        30
+      ],
+      [
+        "07:00",
+        "16:00",
+        30
+      ],
+      [
+        "07:00",
+        "16:00",
+        30
+      ],
+      [
+        "07:00",
+        "16:00",
+        30
+      ],
+      [
+        "07:00",
+        "11:30",
+        0
+      ],
+      null,
+      null
+    ]
+  },
+  {
+    "id": "karl",
+    "name": "Demo Mitarbeiter 7",
+    "email": "demo7@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Helfer",
+    "weekly": 10,
+    "schedule": [
+      [
+        "07:00",
+        "12:00",
+        0
+      ],
+      [
+        "07:00",
+        "12:00",
+        0
+      ],
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "lukas",
+    "name": "Demo Mitarbeiter 8",
+    "email": "demo8@example.invalid",
+    "role": "mitarbeiter",
+    "category": "Lehrling 3./4. LJ",
+    "weekly": 38.5,
+    "schedule": [
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "17:15",
+        30
+      ],
+      [
+        "07:00",
+        "16:45",
+        30
+      ],
+      null,
+      null,
+      null
+    ]
+  }
+]
